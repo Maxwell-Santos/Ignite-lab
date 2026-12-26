@@ -227,7 +227,7 @@ mutation CreateSubscriber($name: String!, $email: String!) {
 ```json
 {
   "name": "Maxwell",
-  "email": "maxwellalves@gmail.com"
+  "email": "usuario@example.com"
 }
 ```
 - Clicar no símbolo de Play la em cima, para fazer a requisição. 
